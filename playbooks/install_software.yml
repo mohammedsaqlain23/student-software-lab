@@ -1,0 +1,13 @@
+---
+- name: Install common software on student server
+  hosts: servers
+  become: yes
+
+  roles:
+    - git
+    - vim
+    - nginx
+    - docker
+    - python
+    - mysql
+
